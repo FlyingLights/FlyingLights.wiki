@@ -12,6 +12,8 @@ After many different experiments, I believe the best board for driving LEDs on a
 
 # The Canopy
 
+
+
 ## LEDs
 I strongly recommend you use WS2813 RGB LEDs to light the canopy. They have a degree of redundancy which means that if one LED dies it does not stop the function of all other LEDs "downstream" from it. WS2812b LEDs work well until they don't!
 

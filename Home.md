@@ -1,11 +1,14 @@
 # Files
 
 ## flyinglights_receiver
+This is the code on the heli that receives data from the LORA radio and drives the onboard RGB LEDs.
 
 # Hardware
-After many different experiments, I believe the best board for driving LEDs on a night flying heli is the Feather M0 LORA from Adafruit. Compared to other boards it is fast with a large memory and is very well built. It has an onboard radio which can be used to trigger the lights in synch with music and in my tests does not interfere with 2.4GHz VBar Neo. I also use the radio for constantly updating it with real time so that a display can be timed to music. When running RGB LEDs most boards "lose time" and cannot update their onboard clocks. This board can also run the FastLED library which is more function-rich than the Neopixel library I used to use. I use the 433Mhz version 
 
-<a href="https://www.adafruit.com/product/3179">https://www.adafruit.com/product/3179</a>
+## On the heli
+After many different experiments, I believe the best board for driving LEDs on a night flying heli is the Feather M0 LORA from Adafruit. Compared to other boards it is fast with a large memory and is very well built. It has an onboard radio which can be used to trigger the lights in synch with music and in my tests it does not interfere with a 2.4GHz VBar Neo. I also use the onboard LORA radio for constantly updating the board with real time from my ground control station so that the LED display can be timed to music. When running RGB LEDs most boards "lose time" and cannot update their onboard clocks properly. This board can also run the FastLED library which is more function-rich than the Neopixel library I used previously. I use the 433Mhz version.
+
+[https://www.adafruit.com/product/3179](https://www.adafruit.com/product/3179)
 
 # The Canopy
 

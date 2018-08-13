@@ -4,7 +4,7 @@ This system uses 433MHz LORA radio for a ground system to communicate with the h
 
 I will provide code and instructions to build three different ground control systems. 
 
-1) A simple run/stop system based on a Feather or Arduino Uno board. It needs very few parts other than a 1s lipo and a switch.
+1) A simple run/stop system based on a Feather or Arduino Uno board. It needs very few parts other than a lipo and a switch.
 
 2) A more complex control system with four modes - run, ready, demo and stop - as well as an LCD display for showing the current mode. 
 

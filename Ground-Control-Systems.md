@@ -1,0 +1,16 @@
+The aim is to have a night flying system that can be triggered remotely and synchronised perfectly with music. 
+
+This system uses 433MHz LORA radio for a ground system to communicate with the heli. It also communicates with an Arduino-driven MP3 player so that music and LEDs are in time. 
+
+I will provide code and instructions to build three different ground control systems. 
+
+1) A simple run/stop system based on a Feather or Arduino Uno board. It needs very few parts other than a 1s lipo and a switch.
+
+2) A more complex control system with four modes - run, ready, demo and stop - as well as an LCD display for showing the current mode. 
+
+3) An "ultimate" control system which has all the above features but also sends a spectrum analyser signal over the radio for more effects. This needs an Adafruit Music Maker board and MSGEQ7 spectrum analyser chip.
+
+I suggest you build the simple control system first and then re-use the parts to build more complex one when you have got that working. 
+
+
+

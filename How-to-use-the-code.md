@@ -1,1 +1,0 @@
-This is going to be about how to use the code in flyinglights_receiver to make it work on your heli and develop nightflying light routines.

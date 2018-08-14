@@ -8,7 +8,7 @@ I will provide code and instructions to build three different ground control sys
 
 2) A more complex control system with four modes - run, ready, demo and stop - as well as an LCD display for showing the current mode. 
 
-3) An "ultimate" control system which has all the above features but also sends a spectrum analyser signal over the radio for more effects. This needs an Adafruit Music Maker board and MSGEQ7 spectrum analyser chip. It requires two Arduino Unos running [MSGEQ7_Transmitter.ino](https://github.com/FlyingLights/FlyingLights/tree/master/MSGEQ7_Transmitter) and [Music_Buttons_Display.ino](https://github.com/FlyingLights/FlyingLights/tree/master/Music_Buttons_Display.ino).
+3) An "ultimate" control system which has all the above features but also sends a spectrum analyser signal over the radio for more effects. This needs an [Adafruit "Music Maker" MP3 Shield](https://www.adafruit.com/product/1790), an [Adafruit RFM96W LoRa Radio Transceiver Breakout](https://www.adafruit.com/product/3073) and [MSGEQ7 spectrum analyser chip](https://github.com/NicoHood/MSGEQ7). It requires two Arduino Unos running [MSGEQ7_Transmitter.ino](https://github.com/FlyingLights/FlyingLights/tree/master/MSGEQ7_Transmitter) and [Music_Buttons_Display.ino](https://github.com/FlyingLights/FlyingLights/tree/master/Music_Buttons_Display.ino).
 
 I suggest you build the simple control system first and then re-use the parts to build more complex one when you have got that working. 
 

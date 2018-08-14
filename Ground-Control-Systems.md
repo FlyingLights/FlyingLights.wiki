@@ -11,7 +11,7 @@ A simple run/stop system based on a Feather M0 LORA. It needs very few parts oth
 A more complex control system with four modes - run, ready, demo and stop - as well as an LCD display for showing the current mode. 
 
 ### 3) Ultimate Control System
-This has all the above features but also sends a spectrum analyser signal over the radio for more effects. It requires two Arduino Unos running [MSGEQ7_Transmitter.ino](https://github.com/FlyingLights/FlyingLights/tree/master/MSGEQ7_Transmitter) and [Music_Buttons_Display.ino](https://github.com/FlyingLights/FlyingLights/tree/master/Music_Buttons_Display.ino).
+This has all the above features but also sends a spectrum analyser signal over the radio for more effects. 
 
 I suggest you build the simple control system first and then re-use the parts to build more complex one when you have got that working. 
 
@@ -24,3 +24,5 @@ Here's what I used to build this system
 * 4x Adafruit 16mm momentary illuminated pushbuttons (red, orange, green, blue)
 * 1x Adafruit 16mm latching on/off pushbutton (white)
 * 1x Momentary foot switch
+
+The code needed is [MSGEQ7_Transmitter.ino](https://github.com/FlyingLights/FlyingLights/tree/master/MSGEQ7_Transmitter) and [Music_Buttons_Display.ino](https://github.com/FlyingLights/FlyingLights/tree/master/Music_Buttons_Display.ino).

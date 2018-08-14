@@ -2,8 +2,8 @@ This repository of code can be used for building night-flying helicopters with s
 
 This is the sort of thing you can achieve!
 
-[https://www.youtube.com/watch?v=8edbKcMc8i0](https://www.youtube.com/watch?v=8edbKcMc8i0)
-[https://www.youtube.com/watch?v=QOFWG0wzcXY](https://www.youtube.com/watch?v=QOFWG0wzcXY)
+* [https://www.youtube.com/watch?v=8edbKcMc8i0](https://www.youtube.com/watch?v=8edbKcMc8i0)
+* [https://www.youtube.com/watch?v=QOFWG0wzcXY](https://www.youtube.com/watch?v=QOFWG0wzcXY)
 
 Click on the sidebar to the right for more info ---------->
 

@@ -13,9 +13,9 @@ The power connectors between the canopy (which vibrates a lot) and the battery (
 ![Tamiya Connectors](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/tamiya.jpg)
 
 ## Other Connectors
-For connectors which connect the M0 Feather Board to the canopy and connect the tail and skid lights to the canopy I strongly suggest you use JST SM connectors. They have a clip and never seem to come unplugged. I have used 2,3,4 & 5 pin connectors as necessary. 
+For connectors which connect the M0 Feather Board to the canopy and connect the tail and skid lights to the canopy we strongly suggest you use JST SM connectors. They have a clip and never seem to come unplugged. We have used 2,3,4 & 5 pin connectors as necessary. 
 
-[Google Images of JST SM Connectors](https://www.google.com/search?q=jst+sm+connector&source=lnms&tbm=isch&sa=X&ved=0ahUKEwia0KDV7OHcAhWKDcAKHbbxCXsQ_AUICygC&biw=1920&bih=974)
+![JST SM connectors](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/jst_sm.jpg)
 
 # Apply LED strips and stick them down
 # Wire up power

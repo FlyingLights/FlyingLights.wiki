@@ -11,8 +11,16 @@ A simple run/stop system based on a Feather M0 LORA. It needs very few parts oth
 A more complex control system with four modes - run, ready, demo and stop - as well as an LCD display for showing the current mode. 
 
 ### 3) Ultimate Control System
-This has all the above features but also sends a spectrum analyser signal over the radio for more effects. It needs an [Adafruit "Music Maker" MP3 Shield](https://www.adafruit.com/product/1790), an [Adafruit RFM96W LoRa Radio Transceiver Breakout](https://www.adafruit.com/product/3073) and [MSGEQ7 spectrum analyser chip](https://github.com/NicoHood/MSGEQ7). It requires two Arduino Unos running [MSGEQ7_Transmitter.ino](https://github.com/FlyingLights/FlyingLights/tree/master/MSGEQ7_Transmitter) and [Music_Buttons_Display.ino](https://github.com/FlyingLights/FlyingLights/tree/master/Music_Buttons_Display.ino).
+This has all the above features but also sends a spectrum analyser signal over the radio for more effects. It requires two Arduino Unos running [MSGEQ7_Transmitter.ino](https://github.com/FlyingLights/FlyingLights/tree/master/MSGEQ7_Transmitter) and [Music_Buttons_Display.ino](https://github.com/FlyingLights/FlyingLights/tree/master/Music_Buttons_Display.ino).
 
 I suggest you build the simple control system first and then re-use the parts to build more complex one when you have got that working. 
 
-
+### Ultimate Control System Build
+Here's what I used to build this system
+* 2x Arduino UNOs clones. (I particularly like the ones with a separate row of inner header pin holes. They are readily available on eBay. It is much easier to use these when there are a lot of connections to make with this system and you can use the inner headers too.
+* 1x [Adafruit "Music Maker" MP3 Shield](https://www.adafruit.com/product/1790)
+* 1x [Adafruit RFM96W LoRa Radio Transceiver Breakout](https://www.adafruit.com/product/3073)
+* 1x MSGEQ7 board. You can make your own or find them ready made but there are good reference instructions [here](https://github.com/NicoHood/MSGEQ7). 
+* 4x Adafruit 16mm momentary illuminated pushbuttons (red, orange, green, blue)
+* 1x Adafruit 16mm latching on/off pushbutton (white)
+* 1x Momentary foot switch

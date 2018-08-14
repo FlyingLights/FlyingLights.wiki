@@ -26,3 +26,5 @@ Here's what I used to build this system
 * 1x Momentary foot switch
 
 The code needed is [MSGEQ7_Transmitter.ino](https://github.com/FlyingLights/FlyingLights/tree/master/MSGEQ7_Transmitter) and [Music_Buttons_Display.ino](https://github.com/FlyingLights/FlyingLights/tree/master/Music_Buttons_Display.ino).
+
+![circuit diagram for ultimate control board](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/ultimate%20control_bb.png)

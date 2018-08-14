@@ -8,6 +8,12 @@ It is not necessary to use any form of waterproof LEDs - the lighter the better.
 They should be arranged in horizontal rows on the canopy. There are direction arrows on the strip to show which way the signal travels. It is easiest to wire them up if alternate rows run in different directions (see pic below). The strips have double sided tape on the back which works well in flat areas although you will also have to use some CA glue in areas where the canopy is curved... otherwise they tend to lift off. Try to keep the LEDs vertically above each other in columns - it will make it much easier to create good effects later.
 
 
+![Alternate rows running different ways with LEDs lined up in columns](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/IMG_2690.JPG)
+
+## Signal wires
+It is best to use very thin (35swg) enamelled copper wire to connect the strips up with signal wires. Connect DO to DI and BO to BI without letting the wires touch. Little blobs of CA are perfect for holding them down. If they need to cross then just put some thin heat shrink over them. The whole canopy should be connected up so that there is one chain of LEDs in series.
+
+![signal wires](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/IMG_2688.JPG)
 
 
 ## Power

@@ -1,0 +1,1 @@
+If you want to make a routine to music you need to build an Arduino controlled MP3 player so that the ground control system can trigger music at exactly the same time as the LED display begins. With the system they will be perfectly synchronised.

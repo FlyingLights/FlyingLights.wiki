@@ -2,7 +2,13 @@
 Here's a use for that really beaten up canopy - we've even made night flyer canopies out of things that have been in a big crash. Fix it up  and spray with it matt black aerosol paint. You're going to stick stuff all over it so it doesn't have to be perfect!
 
 ## WS2813 LEDs
-We strongly recommend you use WS2813 RGB LEDs to light the canopy. They have an extra signal wire for redundancy so that if one LED dies it does not stop the function of all other LEDs "downstream". WS2812b LEDs only have one data wire. They work well until they don't.
+We strongly recommend you use WS2813 RGB LEDs to light the canopy. They have an extra signal wire for redundancy so that if one LED dies it does not stop the function of all other LEDs "downstream". WS2812b LEDs only have one data wire and although they work well most of the time, if one fails they can stop much of the canopy working.
+It is not necessary to use any form of waterproof LEDs - the lighter the better. The strips with 60LEDs/m work very well. 144LEDs/m are more difficult to work with and if one stops working it is much more difficult to replace just that one rather than the whole strip.
+
+They should be arranged in horizontal rows on the canopy. There are direction arrows on the strip to show which way the signal travels. It is easiest to wire them up if alternate rows run in different directions (see pic below). The strips have double sided tape on the back which works well in flat areas although you will also have to use some CA glue in areas where the canopy is curved... otherwise they tend to lift off. Try to keep the LEDs vertically above each other in columns - it will make it much easier to create good effects later.
+
+
+
 
 ## Power
 The best way to power the LEDs is to run them straight off a 1s Lipo. This can be harvested from a damaged 6s pack. Simply desolder the cells and solder a new connector onto one cell. Make sure you get the polarity right. If you plug it in the wrong way you could destroy all the LEDs on a canopy in an instant. 

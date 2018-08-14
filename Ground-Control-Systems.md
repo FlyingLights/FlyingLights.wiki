@@ -22,9 +22,11 @@ Here's what I used to build this system
 * 1x [Adafruit RFM96W LoRa Radio Transceiver Breakout](https://www.adafruit.com/product/3073)
 * 1x MSGEQ7 board. You can make your own or find them ready made but there are good reference instructions [here](https://github.com/NicoHood/MSGEQ7). 
 * 4x Adafruit 16mm momentary illuminated pushbuttons (red, orange, green, blue)
-* 1x Adafruit 16mm latching on/off pushbutton (white)
+* 1x Adafruit 16mm latching on/off pushbutton (white) for the power switch
 * 1x Momentary foot switch
 
 The code needed is [MSGEQ7_Transmitter.ino](https://github.com/FlyingLights/FlyingLights/tree/master/MSGEQ7_Transmitter) and [Music_Buttons_Display.ino](https://github.com/FlyingLights/FlyingLights/tree/master/Music_Buttons_Display.ino).
+
+The circuit diagram below is best downloaded in order to see it fullsize!
 
 ![circuit diagram for ultimate control board](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/ultimate%20control_bb.png)

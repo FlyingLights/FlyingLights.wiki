@@ -20,7 +20,7 @@ Colour is a 24-bit number that can represent any mixture of red, green and blue.
 
 BLUE, RED, GREEN, MAGENTA, CYAN, YELLOW, ORANGE, PINK, DULLYELLOW, DULLRED, DULLGREEN, DULLCYAN, DULLMAGENTA,DULLBLUE, DULLORANGE, DULLPINK, BLACK, WHITE, LIGHTGREY, GREY & DULLGREY.
 
-# SPECIAL FUNCTIONS:
+# Special Functions:
 
 ### WaitUntil(TIME_IN_MILLISECONDS);
 
@@ -30,7 +30,7 @@ This function waits until TIME_IN_MILLISECONDS is reached.
 
 This must always placed at the end of the routine. The code waits here until another mode is selected. Without it the run routine will repeat again.
 
-# STATIC COLOURS AND HUES
+# Static Colours & Hues:
 
 ### ColourAll (COLOUR);
 ### ColourCanopy (COLOUR);
@@ -41,8 +41,6 @@ This must always placed at the end of the routine. The code waits here until ano
 ### ColourSkidsUnder (COLOUR);
 ### ColourSkidsSide (COLOUR);
 
-COLOUR is a 24-bit colour and can be one of the pre-defined colours such as RED.
-
 ### HueAll (COLOUR);
 ### HueCanopy (COLOUR);
 ### HueTail (COLOUR);
@@ -52,9 +50,7 @@ COLOUR is a 24-bit colour and can be one of the pre-defined colours such as RED.
 ### HueSkidsUnder (COLOUR);
 ### HueSkidsSide (COLOUR);
 
-HUE is an 8-bit (0-255) number that represents the colours of the rainbow. You can also use predefined hues such as HUE_AQUA.
-
-# MERGING COLOURS AND HUES
+# Merging Colours and Hues:
 
 The following functions will fade one colour or hue into another, finishing at the end time.
 
@@ -107,7 +103,7 @@ PERCENT_OF_PIXELS_ON can be from 0.01 to 100
 FADE_SPEED determines how fast the pixels fade to black (0= instant, 255= v.slow)
 Runs until TIME_IN_MILLISECONDS is reached
 
-# MERGING & SPARKLING EFFECTS
+# Merging/Sparkling Effects:
 
 ### ColourMergeAllSparklingCanopyTailBoomUntil (TIME_IN_MILLISECONDS, PERCENT_OF_PIXELS_ON, START_COLOUR, END_COLOUR, FADE_SPEED)
 
@@ -115,9 +111,6 @@ This sparkles the canopy and tail boom with the rest of the heli solid colour.
 The colour merges from COLOUR_1 to COLOUR_2 until TIME_IN_MILLISECONDS is reached.
 PERCENT_OF_PIXELS_ON can be from 0.01 to 100 and is just for canopy and tail boom.
 FADE_SPEED determines how fast the pixels fade to black (0= instant, 255= v.slow)
-
-
-
 
 
 

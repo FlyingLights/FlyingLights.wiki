@@ -1,6 +1,6 @@
 
 
-**These are the functions that can be used in the RUN section of Flyinglights_Receiver.ino. It is the very last section of the code and where you put together the light routine.**
+**These are the functions that can be used in the RUN section of Flyinglights_Receiver.ino. This is where you put together the light routine and is in the last section of the code.**
 
 # Using Hue and Colour
 
@@ -8,15 +8,17 @@ Some functions use Hue and others use Colour.
 
 ## Hue
 
-Hue is a number from 0-255 which represents the full colours of the rainbow. It is quick and easy but doesn't include white, black or any darker shades. You can also use predefined hues such as HUE_RED, HUE_ORANGE, HUE_YELLOW, HUE_GREEN, HUE_AQUA, HUE_BLUE, HUE_PURPLE & HUE_PINK.
+Hue is a number from 0-255 which represents the full colours of the rainbow. 
 
 0=red, 32=orange, 64=yellow, 96=green, 128=aqua, 160=blue, 192=purple, 224=pink
+
+It is quick and easy but doesn't include white, black or any darker shades. You can also use predefined hues such as HUE_RED, HUE_ORANGE, HUE_YELLOW, HUE_GREEN, HUE_AQUA, HUE_BLUE, HUE_PURPLE & HUE_PINK.
 
 ![FastLED rainbow](https://raw.githubusercontent.com/FastLED/FastLED/gh-pages/images/HSV-rainbow-with-desc.jpg)
 
 ## Colour
 
-Colour is a 24-bit number that can represent any mixture of red, green and blue. It can be represented by hexadecimal numbers such as 0xFF0000 (red) but mostly it is better just to use the following colours which are referenced in Flyinglights_Receiver:
+Colour is a 24-bit number that can represent any mixture of red, green and blue. It can be represented by hexadecimal numbers such as 0xFF0000 (red) but it is usually better to use the following colours which are referenced in the Flyinglights_Receiver code§:
 
 BLUE, RED, GREEN, MAGENTA, CYAN, YELLOW, ORANGE, PINK, DULLYELLOW, DULLRED, DULLGREEN, DULLCYAN, DULLMAGENTA,DULLBLUE, DULLORANGE, DULLPINK, BLACK, WHITE, LIGHTGREY, GREY & DULLGREY.
 
@@ -112,5 +114,35 @@ The colour merges from COLOUR_1 to COLOUR_2 until TIME_IN_MILLISECONDS is reache
 PERCENT_OF_PIXELS_ON can be from 0.01 to 100 and is just for canopy and tail boom.
 FADE_SPEED determines how fast the pixels fade to black (0= instant, 255= v.slow)
 
+# Spectrum Analyser Effects:
 
+These effects produce a horizontal spectrum analyser function to match music. 7 horizontal bars with bass at the top and treble at the bottom. They require the Ultimate ground control system to work. 
 
+### Spectrum(TIME_IN_MILLISECONDS, COLOUR, FADE_SPEED)
+
+COLOUR is the 24-bit colour of the bars with black background and it runs until TIME_IN_MILLISECONDS.
+FADE_SPEED determines how fast the pixels fade to black (0= instant, 255= v.slow).
+
+### SpectrumTop(TIME_IN_MILLISECONDS, COLOUR_BARS, COLOUR_TOPS, FADE_SPEED)
+
+COLOUR_BARS is the 24-bit colour of the bars with black background and it runs until TIME_IN_MILLISECONDS.
+COLOUR_TOPS is a one pixel top on the bars which drops more slowly. 
+FADE_SPEED determines how fast the pixels fade to black (0= instant, 255= v.slow).
+
+# "Starlights" Effects:
+
+These effects produce horizontal "shooting stars" that travel along the canopy and are randomly triggered. 
+
+### Starlights(TIME_IN_MILLISECONDS, COLOUR, FADE_SPEED, WAIT)
+
+Stars travel from front to back.
+COLOUR is the 24-bit colour of the stars and it runs until TIME_IN_MILLISECONDS.
+FADE_SPEED determines how fast the pixels fade to black (0= instant, 255= v.slow).
+WAIT slows the function down by that number of milliseconds on each cycle. 
+
+### ReverseStarlights(TIME_IN_MILLISECONDS, COLOUR, FADE_SPEED, WAIT)
+
+Stars travel from back to front.
+COLOUR is the 24-bit colour of the stars and it runs until TIME_IN_MILLISECONDS.
+FADE_SPEED determines how fast the pixels fade to black (0= instant, 255= v.slow).
+WAIT slows the function down by that number of milliseconds on each cycle. 

@@ -64,7 +64,7 @@ Runs until TIME_IN_MILLIDECONDS is reached.
 This fills the heli with HUE_1 which merges to HUE_2.
 Runs until TIME_IN_MILLISECONDS is reached.
 
-# SPARKLING EFFECTS
+# Sparkling Effects:
 
 ### ColourSparkleAllUntil(TIME_IN_MILLISECONDS, PERCENT_OF_PIXELS_ON, COLOUR, FADE_SPEED)
 

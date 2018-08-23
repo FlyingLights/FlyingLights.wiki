@@ -27,6 +27,7 @@ Here's what I used to build this system
 
 The code needed is [MSGEQ7_Transmitter.ino](https://github.com/FlyingLights/FlyingLights/tree/master/MSGEQ7_Transmitter) and [Music_Buttons_Display.ino](https://github.com/FlyingLights/FlyingLights/tree/master/Music_Buttons_Display.ino).
 
-The circuit diagram below is best downloaded in order to see it fullsize!
+The circuit diagram is below. Probably best downloaded in order to see it fullsize!
+NB There is another Arduino Uno stacked under the Music Maker board on the left.
 
 ![circuit diagram for ultimate control board](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/ultimate%20control_bb.png)

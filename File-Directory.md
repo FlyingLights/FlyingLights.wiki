@@ -1,4 +1,4 @@
-## flyinglights_receiver.ino
+## Flyinglights_Receiver.ino
 This is the code on the Feather board on the heli that receives data from the LORA radio and drives the onboard RGB LEDs.
 
 ## MSGEQ7_Transmitter.ino

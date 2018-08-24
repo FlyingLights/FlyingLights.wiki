@@ -1,4 +1,4 @@
-This code can be used for building night-flying helicopters with synchronised LED displays on canopy, tail and skids.
+This code can be used for building night-flying helicopters with music-synchronised LED displays on canopy, tail and skids.
 
 This is the sort of thing you can achieve!
 

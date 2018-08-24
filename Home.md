@@ -9,5 +9,5 @@ Click on the menu to the right (or below) for more info about how to do it.
 
 ![Pic of night flying canopy in soft focus](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/softfocuscanopy.jpg)
 
-Please note that whilst flying model helicopters is a lot of fun, it is also inherently dangerous. If you chose to fly model helicopters at night and only illuminated with RGB LEDs there is a higher level of danger. You should only use this system if the model is flown by an experienced pilot and they are happy to accept full responsibility and liability for its use. I don't accept any liability for your loss, injury or broken helicopters!
+Please note that whilst flying model helicopters is a lot of fun, it is also inherently dangerous. If you chose to fly model helicopters at night and only illuminated with RGB LEDs there is a higher level of danger. You should only use this system if the model is flown by an experienced pilot and they are happy to accept full responsibility and liability for its use. I don't accept any liability for injury, broken helicopters or dented pride!
 

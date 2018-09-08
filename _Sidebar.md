@@ -15,7 +15,7 @@
 # On the helicopter
 [[How to build the RGB Night Flying Canopy]]
 
-[[Feather M0 LORA board & connections]]
+[[Feather M0 LORA board and connections]]
 
 # Making a light routine to music
 [[Sonic Visualiser]]

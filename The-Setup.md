@@ -1,6 +1,8 @@
 Overall you need to build four things:
 
-(1) An RGB LED canopy
-(2) A control board on the helicopter to drive the LEDs
-(3) A ground control system with foot pedal to trigger the LEDs.
-(4) (Optional) A radio-controlled mp3 player to play music in synch with the LEDs.
+* An RGB LED canopy
+* A control board on the helicopter to drive the LEDs
+* A ground control system with foot pedal to trigger the LEDs.
+* (Optional) A radio-controlled mp3 player to play music in synch with the LEDs.
+
+![Sketch of setup](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/IMG_2767.jpg)

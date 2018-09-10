@@ -25,7 +25,7 @@ Here's what I used to build this system
 * 1x Adafruit 16mm latching on/off pushbutton (white) for the power switch
 * 1x Momentary foot switch
 
-The code needed is [MSGEQ7_Transmitter.ino](https://github.com/FlyingLights/FlyingLights/tree/master/MSGEQ7_Transmitter) and [Music_Buttons_Display.ino](https://github.com/FlyingLights/FlyingLights/tree/master/Music_Buttons_Display.ino).
+The code needed is MSGEQ7_Transmitter.ino and Music_Buttons_Display.ino
 
 The circuit diagram is below. Probably best downloaded in order to see it fullsize!
 NB There is another Arduino Uno stacked under the Music Maker board on the left.

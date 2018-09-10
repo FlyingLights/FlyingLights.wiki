@@ -1,6 +1,8 @@
 # Get Started
 [[Home]]
 
+[[The Setup]]
+
 [[File Directory]]
 
 [[How to download the files]]

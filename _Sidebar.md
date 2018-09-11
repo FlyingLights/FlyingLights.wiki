@@ -20,6 +20,8 @@
 # On the helicopter
 * [[RGB LED Canopy]]
 
+* [[LEDs on the Skids]]
+
 * [[Heli Control Board]]
 
 # Making a light routine to music

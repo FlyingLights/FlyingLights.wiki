@@ -15,4 +15,4 @@ through a 2-pin JST PH connector that plugs straight into the Feather board (see
 Data cables to the skids and tail could run via the airframe but we prefer to have them go via the canopy. It allows the airframe to remain relatively free of electronics if you also want to use it as a day flyer. The best connector for connecting the data lines, GND and +ve is a JST SM connector which has a clip and never seems to come undone in flight (see diagram below).
 
 
-![Feather M0 LORA connections](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/Heli%20Arduino.png)
+![Feather M0 LORA connections](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/Heli%20Control%20Board.png)

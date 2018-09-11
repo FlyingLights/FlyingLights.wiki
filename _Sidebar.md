@@ -14,7 +14,7 @@
 
 [[Modes of Operation]]
 
-[[Arduino MP3 Player]]
+[[Radio Controlled MP3 Player]]
 
 # On the helicopter
 [[How to build the RGB LED Canopy]]

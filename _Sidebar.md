@@ -17,7 +17,7 @@
 [[Arduino MP3 Player]]
 
 # On the helicopter
-[[How to build the RGB Night Flying Canopy]]
+[[How to build the RGB LED Canopy]]
 
 [[Heli Control Board]]
 

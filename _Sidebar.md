@@ -10,9 +10,13 @@
 [[Download Arduino Libraries]]
 
 # On the ground
+
+## Ground Control Systems
 [[Ground Control Systems]]
 
 [[Modes of Operation]]
+
+## Radio Controlled MP3 Player
 
 [[Radio Controlled MP3 Player]]
 

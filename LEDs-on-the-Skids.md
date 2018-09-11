@@ -1,0 +1,1 @@
+We think it is best to wire up the LEDs on the skids so the data cable splits to supply the same data to left and right sides. This precludes lighting the left and right sides differently but you could easily modify the system if you preferred to have it that way. 

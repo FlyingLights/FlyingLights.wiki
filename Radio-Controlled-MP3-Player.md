@@ -6,7 +6,7 @@ There are two versions of the MP3 player although both are best on Adafruit Musi
 
 ## Arduino Uno MP3 Player
 
-### Files
+### Files to be uploaded
 
   * **MP3_Player.ino**
 

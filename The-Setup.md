@@ -1,4 +1,4 @@
-Overall you need to build four things:
+You need to build four things. All the information you need for the build and programming is on these pages. 
 
 * An RGB LED canopy
 * A control board on the helicopter to drive the LEDs

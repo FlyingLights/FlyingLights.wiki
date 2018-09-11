@@ -1,4 +1,4 @@
-These instructions and code can be used for building night-flying helicopters with music-synchronised LED displays on canopy, tail and skids.
+Home to night-flying model helicopters with LED lights timed to music.
 
 This is the sort of thing you can achieve!
 

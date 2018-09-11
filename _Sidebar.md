@@ -5,7 +5,7 @@
 
 [[File Directory]]
 
-[[How to download the files]]
+[[Download the Files]]
 
 [[Download Arduino Libraries]]
 

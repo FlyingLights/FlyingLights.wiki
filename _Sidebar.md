@@ -12,6 +12,8 @@
 # On the ground
 [[Ground Control Systems]]
 
+[[Modes of Operation]]
+
 [[Arduino MP3 Player]]
 
 # On the helicopter

@@ -4,6 +4,16 @@ There are two versions of the MP3 player although both are best on Adafruit Musi
 
 ## Feather MP3 Player
 
+### Files to be uploaded
+
+  * **Feather_MP3_Player.ino**
+
+    This code runs on the [Adafruit Feather M0 Basic Proto board](https://www.adafruit.com/product/2772). It controls the Featherwing Music Maker board.
+
+  * **Feather_MP3_Receiver.ino**
+
+    This code runs on a Feather M0 LORA board. It receives signals from the ground control system and communicates with the other board using 4 pins. (We have tried to enable I2C communication between these boards but the I2C communication between Feather boards is not entirely reliable).
+
 ## Arduino Uno MP3 Player
 
 ### Files to be uploaded

@@ -21,7 +21,7 @@ We suggest you add one to the total number of pixels as it seems to make the las
     {999, 999, 999, 999, 34, 33, 32, 999, 6, 5, 4, 3, 2, 1, 0, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999, 999},
     };
 
-There is a section for referencing the location of all the LEDs on the canopy. Some of the basic functions in the code don't need this but the best effects rely on it. It takes a bit of effort to count the LEDs but we have made it much easier to write this section with two excel spreadsheets called leftcanopy_array_maker.xlsx and rightcanopy_array_maker.xlsx. Follow the instructions in those spreadsheets and you should be able to paste the code in to match your canopy. The first LED is referenced as 0 then 1, 2, 3 etc.
+There is a section for referencing the location of all the LEDs on the canopy. Some of the basic functions in the code don't need this but the best effects rely on it. It takes a bit of effort to count the LEDs but we have made it much easier to write this section with two excel spreadsheets called [leftcanopy_array_maker.xlsx](https://github.com/FlyingLights/FlyingLights/blob/master/leftcanopy_array_maker.xlsx) and [rightcanopy_array_maker.xlsx](https://github.com/FlyingLights/FlyingLights/blob/master/rightcanopy_array_maker.xlsx). Follow the instructions in those spreadsheets and you should be able to paste the code in to match your canopy. The first LED is referenced as 0 then 1, 2, 3 etc.
 
 ## Unique Address
 

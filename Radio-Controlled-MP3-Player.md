@@ -1,6 +1,6 @@
 If you want to make a routine to music you need to build an Arduino controlled MP3 player so that the ground control system can trigger music at exactly the same time as the LED display begins. 
 
-There are two versions of the MP3 player although both are best on Adafruit Music Maker boards. One on the [Featherwing version](https://www.adafruit.com/product/3357) and one on the [Arduino Uno version](https://www.adafruit.com/product/1790). We suggest you build the feather version unless you already have the parts for the other. It is simple to assemble and very neat. 
+There are two versions of the MP3 player although both are best on Adafruit Music Maker boards. One on the [Featherwing](https://www.adafruit.com/product/3357) version and one on the [Arduino Uno](https://www.adafruit.com/product/1790) version. We suggest you build the feather version unless you already have the parts for the other. It is simple to assemble and very neat. 
 
 ## Feather MP3 Player
 

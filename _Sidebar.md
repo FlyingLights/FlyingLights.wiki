@@ -1,28 +1,28 @@
 # Get started
-[[Home]]
+* [[Home]]
 
-[[The Setup]]
+* [[The Setup]]
 
-[[File Directory]]
+* [[File Directory]]
 
-[[Download the Files]]
+* [[Download the Files]]
 
-[[Download Arduino Libraries]]
+* [[Download Arduino Libraries]]
 
 # On the ground
 
-[[Ground Control Systems]]
+* [[Ground Control Systems]]
 
-[[Modes of Operation]]
+  * [[Modes of Operation]]
 
-[[Radio Controlled MP3 Player]]
+* [[Radio Controlled MP3 Player]]
 
 # On the helicopter
-[[RGB LED Canopy]]
+* [[RGB LED Canopy]]
 
-[[Heli Control Board]]
+* [[Heli Control Board]]
 
 # Making a light routine to music
-[[Sonic Visualiser]]
+* [[Sonic Visualiser]]
 
-[[RUN Functions]]
+* [[RUN Functions]]

@@ -18,7 +18,7 @@
 [[Radio Controlled MP3 Player]]
 
 # On the helicopter
-[[How to build the RGB LED Canopy]]
+[[RGB LED Canopy]]
 
 [[Heli Control Board]]
 

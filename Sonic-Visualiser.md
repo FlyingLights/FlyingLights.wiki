@@ -2,6 +2,6 @@
 
 [You can download it here](https://www.sonicvisualiser.org/download.html) 
 
-[Here's a video](https://www.youtube.com/watch?v=gri0n0Dbsbk) on how to use it to work out timings.
+[Here's a video](https://www.youtube.com/watch?v=gri0n0Dbsbk) on how to use it to work out timings in milliseconds.
 
 ![Sonic Visualiser](https://raw.githubusercontent.com/FlyingLights/FlyingLights/master/images/sonicvis.png)

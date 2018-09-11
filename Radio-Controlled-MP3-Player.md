@@ -4,6 +4,12 @@ There are two versions of the MP3 player although both are best on Adafruit Musi
 
 ## Feather MP3 Player
 
+All you need to build this system is three boards and some header pins.
+
+* 1x [Adafruit Feather M0 Basic Proto board](https://www.adafruit.com/product/2772)
+* 1x [Adafruit Music Maker FeatherWing](https://www.adafruit.com/product/3357)
+* 1x [Adafruit Feather M0 RFM96 LoRa Radio - 433MHz](https://www.adafruit.com/product/3179)
+
 ### Files to be uploaded
 
   * **Feather_MP3_Player.ino**

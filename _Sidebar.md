@@ -7,7 +7,7 @@
 
 [[How to download the files]]
 
-[[Which libraries do I need for this project?]]
+[[Download Arduino Libraries]]
 
 # On the ground
 [[Ground Control Systems]]

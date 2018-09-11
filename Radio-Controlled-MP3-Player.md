@@ -8,11 +8,13 @@ There are two versions of the MP3 player although both are best on Adafruit Musi
 
 ### Files
 
-  * MP3_Player.ino
+  * **MP3_Player.ino**
+
     This code runs on an Arduino UNO with an Adafruit Music Maker board stacked on top of it. It is connected 
 by I2C to another Arduino UNO that acts as a radio receiver. 
 
-  * I2C_Receiver.ino
+  * **I2C_Receiver.ino**
+
     This code runs on an Arduino UNO connected to a LORA radio module. It is connected by I2C to another Arduino UNO that plays mp3 files. 
 
 ## SD Card Files

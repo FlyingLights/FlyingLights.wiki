@@ -14,7 +14,7 @@ At the beginning of the code is a section which sets out the arrangement of LEDs
     ////////////////////////////////////////////////////////////////////////////
 
 
-## Make the Light Show
+## Building the Light Show
 
 At the end of the code is where you build the timed light show using preset [Run Functions](https://github.com/FlyingLights/FlyingLights/wiki/Run-Functions).
  

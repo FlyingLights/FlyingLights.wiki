@@ -30,6 +30,6 @@
 
 * [[Flyinglights_Receiver.ino]]
 
-  * [[Customising the First Section]]
+  * [[Custom Setup]]
 
   * [[RUN Functions]]

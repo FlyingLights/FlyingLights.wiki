@@ -35,7 +35,7 @@ At the end of the code is where you build the timed light show using preset [Run
 
 ## Demo and Ready Modes
 
-It is also possible to customise the Demo and Ready modes.
+It is also possible to customise the Demo and Ready modes in a section of code just before the night flying routine.
 
       ////////////////////////////////////////////////////////////////////////////
       // DEMO MODE IS USED TO MAKE SURE EVERYTHING IS WORKING WHEN SETTING UP ////

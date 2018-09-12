@@ -16,7 +16,7 @@ At the beginning of the code is a section which sets out the arrangement of LEDs
 
 ## Make the Light Show
 
-At the end of the code is where you build the timed light show using preset commands
+At the end of the code is where you build the timed light show using preset [Run Functions](https://github.com/FlyingLights/FlyingLights/wiki/Run-Functions).
  
 
       ////////////////////////////////////////////////////////////////////////////
@@ -25,7 +25,7 @@ At the end of the code is where you build the timed light show using preset comm
       ////////////////////////////////////////////////////////////////////////////
       ////////////////////////////////////////////////////////////////////////////
 
-      // Help on using this section is at https://github.com/FlyingLights/FlyingLights/wiki/RUN-Functions
+      // Help on using this section is at https://github.com/FlyingLights/FlyingLights/wiki/Run-Functions
 
       All(black);
       WaitUntil(15279); // wait for "staring upwards at the gleaming stars in the obsidian sky"

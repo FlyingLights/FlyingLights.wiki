@@ -25,8 +25,11 @@
 * [[Heli Control Board]]
 
 # Making a light routine to music
+
 * [[Sonic Visualiser]]
 
-* [[Customising Flyinglights_Receiver.ino]]
+* [[Flyinglights_Receiver.ino]]
 
-* [[RUN Functions]]
+  * [[Customising the First Section]]
+
+  * [[RUN Functions]]

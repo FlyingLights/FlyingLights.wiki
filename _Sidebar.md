@@ -32,4 +32,4 @@
 
   * [[Custom Setup]]
 
-  * [[RUN Functions]]
+  * [[Run Functions]]
